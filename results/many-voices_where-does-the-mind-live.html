@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Many Voices — Where Does the Mind Live?</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,500&family=Inter:wght@400;500;600;700&display=swap');
+:root{--ink:#221D16;--ink-soft:#4A4136;--parchment:#E9DFC7;--card:#FBF6E9;--rubric:#8B2E28;--brass:#8E6A20;--line:#C9BB98;}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;padding:48px 20px 80px;}
+.wrap{max-width:760px;margin:0 auto;}
+.eyebrow{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rubric);font-weight:600;text-align:center;}
+h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:34px;text-align:center;margin:8px 0 4px;}
+.stamp{text-align:center;font-family:'Inter',sans-serif;font-size:11.5px;color:var(--ink-soft);margin-bottom:36px;}
+.ecard{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:20px 22px;margin-bottom:16px;}
+.etop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px;}
+.etop-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px;}
+.etitle{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;}
+.esub{font-family:'Inter',sans-serif;font-size:11px;color:var(--ink-soft);margin-top:2px;}
+.estance{font-family:'Inter',sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;background:#8E6A2016;color:var(--brass);padding:4px 8px;border-radius:12px;white-space:normal;max-width:130px;line-height:1.4;text-align:right;}
+.elisten{background:transparent;border:1px solid var(--line);color:var(--ink-soft);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;flex-shrink:0;transition:border-color .15s ease,color .15s ease;}
+.elisten:hover{border-color:var(--rubric);color:var(--rubric);}
+.elisten.playing{background:var(--rubric);border-color:var(--rubric);color:var(--card);}
+.ebody{font-size:15.5px;line-height:1.6;}
+.ebody.eunavail{font-style:italic;color:var(--ink-soft);}
+.efoot{margin-top:10px;font-family:'Inter',sans-serif;font-size:11.5px;color:#4E5A62;}
+.efoot a{color:var(--rubric);font-weight:600;}
+.ereused{font-style:italic;color:var(--ink-soft);}
+.exp-footer{max-width:760px;margin:36px auto 100px;font-family:'Inter',sans-serif;font-size:11px;color:var(--ink-soft);text-align:center;line-height:1.6;}
+.eplayer{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--parchment);border-radius:30px;padding:10px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:calc(100% - 40px);}
+.eplayer button{background:transparent;border:none;color:var(--parchment);cursor:pointer;font-size:16px;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.eplayer button:hover{background:rgba(255,255,255,.12);}
+.eplayer button.eplay{background:var(--rubric);font-size:14px;}
+.eplayer button:disabled{opacity:.35;cursor:default;}
+.eplayer-now{font-family:'Inter',sans-serif;font-size:12.5px;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.eplayer-voice{font-family:'Inter',sans-serif;font-size:10px;color:#b8ad93;border-left:1px solid rgba(255,255,255,.2);padding-left:12px;white-space:nowrap;}
+.eplayer-diag{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);background:rgba(34,29,22,.92);color:#e6d9b8;font-family:'Inter',sans-serif;font-size:10.5px;padding:6px 12px;border-radius:8px;max-width:calc(100% - 40px);text-align:center;display:none;}
+.eplayer-diag.show{display:block;}
+.print-btn{
+  display:block;margin:14px auto 0;font-family:'Inter',sans-serif;font-size:12px;font-weight:600;
+  letter-spacing:.04em;color:var(--rubric);background:transparent;border:1px solid var(--rubric);
+  border-radius:20px;padding:7px 16px;cursor:pointer;transition:background .15s ease,color .15s ease;
+}
+.print-btn:hover{background:var(--rubric);color:var(--card);}
+@media print{
+  body{padding:0 0 20px;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .print-btn,.eplayer,.eplayer-diag,.elisten{display:none !important;}
+  .ecard{background:#fdfaf1;border:1px solid #ddd;break-inside:avoid;page-break-inside:avoid;box-shadow:none;}
+  .exp-footer{margin-bottom:0;}
+  a{color:#000 !important;text-decoration:underline;}
+}
+</style></head>
+<body><div class="wrap">
+<div class="eyebrow">Many Voices</div>
+<h1>Where Does the Mind Live?</h1>
+<div class="stamp">Saved 30 December 2026 at 15:31 · generated from Build 2026-08-27 · v18</div>
+<button class="print-btn" id="printBtn">🖨 Print / Save as PDF</button>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Christianity</div><div class="esub">General / historic Christian teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind belongs to the embodied soul</div>
+      <button class="elisten" data-id="christianity" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">Historic Christian teaching, as in the Catholic Catechism, holds that the mind isn&#39;t a separate thing housed in the body. It belongs to the spiritual soul, which is the principle that makes the body a living human body. Soul and body are one united human nature, not two separate substances. Because of that, the person is a single unity who is meant to be raised bodily at the end.</div>
+      <div class="efoot">Catechism of the Catholic Church §§362-367 (soul as &quot;form&quot; of the body); 1 Thessalonians 5:23</div><div class="efoot"><a href="https://www.vatican.va/archive/ENG0015/__P1B.HTM" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(Vatican.va (Catechism of the Catholic Church))</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Born-Again / Evangelical</div><div class="esub">Evangelical Protestant emphasis</div></div>
+      <div class="etop-right"><div class="estance">Holistic dualism: mind-soul-body unity</div>
+      <button class="elisten" data-id="bornagain" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The Evangelical Philosophical Society essay concludes that the biblical view of body and soul is both holistic and dualistic. It treats body, heart, soul, spirit, mind, and will as integrated, interdependent parts of one whole person who lives in relationship to God and others. So the mind isn&#39;t a ghost trapped in a brain. It is one dimension of the whole embodied person, and that person&#39;s soul can continue after death.</div>
+      <div class="efoot">Holistic dualism (body-soul unity); Genesis 1:26-27</div><div class="efoot"><a href="https://www.epsociety.org/articles/scripture-and-philosophy-on-the-unity-of-body-and-soul-an-integrative-method-for-theological-anthropology/" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(Evangelical Philosophical Society)</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Catholicism</div><div class="esub">Catholic Church teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind lives in the soul-body unity</div>
+      <button class="elisten" data-id="catholicism" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The Church teaches that the mind&#39;s powers of intellect and will belong to the spiritual soul, which is the &quot;form&quot; that makes the material body a living human body. Soul and body are not two separate things stuck together but one single human nature, so the mind is not housed in the brain alone or trapped in the body like a ghost. God creates each soul directly. The soul survives death and will be reunited with the body at the final resurrection.</div>
+      <div class="efoot">Catechism of the Catholic Church, paragraphs 362-368 (Body and Soul but Truly One), including CCC 365 and 366</div><div class="efoot"><a href="https://www.vatican.va/archive/ENG0015/__P1B.HTM" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(Vatican.va (Catechism of the Catholic Church))</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Jehovah’s Witnesses</div><div class="esub">Watch Tower Society teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind is intellect; heart is motive</div>
+      <button class="elisten" data-id="jw" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The Watch Tower Society&#39;s Insight reference treats the &quot;mind&quot; as the intellect, the capacity to think and reason, and links it with the brain. The Bible&#39;s &quot;heart&quot; is something different: the inner person, meaning emotions, desires, and motives. The two are closely connected and influence each other, but the heart stands for what a person really is inside. Believers are urged to love God with both their heart and their mind.</div>
+      <div class="efoot">Mark 12:28-30 (love God with whole heart, soul, mind); Proverbs 4:23</div><div class="efoot"><a href="https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Heart/" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(JW.org – Insight on the Scriptures, &quot;Heart&quot;)</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Islam</div><div class="esub">Islamic teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind rooted in the spiritual heart</div>
+      <button class="elisten" data-id="islam" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The University of Alabama&#39;s Global Critical Philosophy page on &#39;aql explains that Islamic thought treats the mind, or intellect, as a faculty of the soul (nafs) or heart (qalb) rather than simply a brain function. It is the quality that defines a human being and makes moral responsibility possible. Many traditions see the human intellect as the last link in a chain of intellects reaching back to God. Sufi thinkers add that a sound heart can receive a kind of knowledge beyond ordinary reasoning.</div>
+      <div class="efoot">The doctrine of &#39;aql (intellect) and qalb (heart) in Islamic philosophy, with the Qur&#39;anic concept of the heart (qalb) as the center of understanding</div><div class="efoot"><a href="https://globalcritical.barefield.ua.edu/self-and-persistence/aql-%D8%B9%D9%82%D9%84/" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(University of Alabama Global Critical Philosophy – &#39;Aql)</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Seventh-day Adventism</div><div class="esub">Adventist teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind is part of an indivisible whole</div>
+      <button class="elisten" data-id="sda" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">Adventists teach that a person is one inseparable unity of body, mind, and spirit, so the mind is not a separate immaterial thing housed inside the body. Humans depend on God for life and breath, and the mind exists only as part of the whole living person. This is why the church rejects an independently surviving soul and holds that the whole person is mortal.</div>
+      <div class="efoot">Fundamental Belief #7 (The Nature of Humanity); Genesis 2:7</div><div class="efoot"><a href="https://www.nadadventist.org/beliefs/" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(North American Division of Seventh-day Adventists (nadadventist.org))</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">New International Version</div><div class="esub">Bible, NIV voice — same teaching as Christianity</div></div>
+      <div class="etop-right"><div class="estance">Mind and body, one whole person</div>
+      <button class="elisten" data-id="niv" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The Bible doesn&#39;t picture your mind as a tenant living inside your body. God made you as one whole person, and your thinking, feeling, and choosing all belong to the life he breathed into you. That&#39;s why Scripture cares about your body as much as your spirit, and why the hope of the gospel is that God will raise us up bodily in the end, not just rescue a part of us. Your mind isn&#39;t something you&#39;re stuck with temporarily, but a real piece of who you are, redeemed along with the rest of you.</div>
+      <div class="efoot">1 Thessalonians 5:23; Catechism of the Catholic Church §§362-367 (the unity of body and soul)</div><div class="efoot ereused">same source as Christianity, above</div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Buddhism</div><div class="esub">Buddhist teaching</div></div>
+      <div class="etop-right"><div class="estance">Mind has no fixed location</div>
+      <button class="elisten" data-id="buddhism" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The page tells the practitioner to look for the mind everywhere in the body, from head to toe. People guess the head or the heart, but the mind seems to jump to whichever spot is touched, so no spot can be confirmed. It also isn&#39;t found in outer objects, inside the body, or in the space between. The aim is to become certain that the mind has no dwelling place at all.</div>
+      <div class="efoot">Emptiness (shunyata) of mind; the mind has no fixed dwelling place</div><div class="efoot"><a href="https://tricycle.org/magazine/where-my-mind/" target="_blank" rel="noopener">Verify source →</a> <span class="ereused">(Tricycle: The Buddhist Review)</span></div>
+    </div>
+<div class="ecard">
+      <div class="etop"><div><div class="etitle">Geneva Bible</div><div class="esub">Bible, 1599 Geneva voice — same teaching as Christianity</div></div>
+      <div class="etop-right"><div class="estance">Whole person, soul and body united</div>
+      <button class="elisten" data-id="geneva" title="Listen to this answer">▶</button></div></div>
+      <div class="ebody">The mind dwelleth not as a lodger in the flesh, but belongeth to the reasonable soul which God breathed into man, whereby the body is made a living body; and so the two are knit together by the Creator as one man, not two natures sundered. For this cause the Lord claimeth the whole person in the covenant of grace, and hath promised that the same man, body and soul together, shall be raised up in the last day through Christ, the second Adam. Wherefore let none think the soul a prisoner to be loosed from the body, seeing the redemption reacheth to both.</div>
+      <div class="efoot">1 Thessalonians 5:23; Genesis 2:7; Westminster Confession of Faith, ch. 32 (of the resurrection of the dead)</div><div class="efoot ereused">same source as Christianity, above</div>
+    </div>
+</div>
+<div class="exp-footer">Generated with AI (Claude) from live web searches; each "Verify source" link goes to the original page used — always check it before relying on this. Answers may simplify nuanced positions and don't speak for every believer within a tradition.</div>
+
+<div class="eplayer" id="eplayer">
+  <button id="epBack" title="Previous">⏮</button>
+  <button id="epPlay" class="eplay" title="Play / pause">▶</button>
+  <button id="epFwd" title="Next">⏭</button>
+  <div class="eplayer-now" id="epNow">Ready — press play or tap a card’s ▶</div>
+  <div class="eplayer-voice" id="epVoice">Voice: —</div>
+</div>
+<div class="eplayer-diag" id="epDiag"></div>
+
+<script>
+(function(){
+  var QUEUE = [{"id":"christianity","label":"Christianity","text":"Historic Christian teaching, as in the Catholic Catechism, holds that the mind isn't a separate thing housed in the body. It belongs to the spiritual soul, which is the principle that makes the body a living human body. Soul and body are one united human nature, not two separate substances. Because of that, the person is a single unity who is meant to be raised bodily at the end."},{"id":"bornagain","label":"Born-Again / Evangelical","text":"The Evangelical Philosophical Society essay concludes that the biblical view of body and soul is both holistic and dualistic. It treats body, heart, soul, spirit, mind, and will as integrated, interdependent parts of one whole person who lives in relationship to God and others. So the mind isn't a ghost trapped in a brain. It is one dimension of the whole embodied person, and that person's soul can continue after death."},{"id":"catholicism","label":"Catholicism","text":"The Church teaches that the mind's powers of intellect and will belong to the spiritual soul, which is the \"form\" that makes the material body a living human body. Soul and body are not two separate things stuck together but one single human nature, so the mind is not housed in the brain alone or trapped in the body like a ghost. God creates each soul directly. The soul survives death and will be reunited with the body at the final resurrection."},{"id":"jw","label":"Jehovah’s Witnesses","text":"The Watch Tower Society's Insight reference treats the \"mind\" as the intellect, the capacity to think and reason, and links it with the brain. The Bible's \"heart\" is something different: the inner person, meaning emotions, desires, and motives. The two are closely connected and influence each other, but the heart stands for what a person really is inside. Believers are urged to love God with both their heart and their mind."},{"id":"islam","label":"Islam","text":"The University of Alabama's Global Critical Philosophy page on 'aql explains that Islamic thought treats the mind, or intellect, as a faculty of the soul (nafs) or heart (qalb) rather than simply a brain function. It is the quality that defines a human being and makes moral responsibility possible. Many traditions see the human intellect as the last link in a chain of intellects reaching back to God. Sufi thinkers add that a sound heart can receive a kind of knowledge beyond ordinary reasoning."},{"id":"sda","label":"Seventh-day Adventism","text":"Adventists teach that a person is one inseparable unity of body, mind, and spirit, so the mind is not a separate immaterial thing housed inside the body. Humans depend on God for life and breath, and the mind exists only as part of the whole living person. This is why the church rejects an independently surviving soul and holds that the whole person is mortal."},{"id":"niv","label":"New International Version","text":"The Bible doesn't picture your mind as a tenant living inside your body. God made you as one whole person, and your thinking, feeling, and choosing all belong to the life he breathed into you. That's why Scripture cares about your body as much as your spirit, and why the hope of the gospel is that God will raise us up bodily in the end, not just rescue a part of us. Your mind isn't something you're stuck with temporarily, but a real piece of who you are, redeemed along with the rest of you."},{"id":"buddhism","label":"Buddhism","text":"The page tells the practitioner to look for the mind everywhere in the body, from head to toe. People guess the head or the heart, but the mind seems to jump to whichever spot is touched, so no spot can be confirmed. It also isn't found in outer objects, inside the body, or in the space between. The aim is to become certain that the mind has no dwelling place at all."},{"id":"geneva","label":"Geneva Bible","text":"The mind dwelleth not as a lodger in the flesh, but belongeth to the reasonable soul which God breathed into man, whereby the body is made a living body; and so the two are knit together by the Creator as one man, not two natures sundered. For this cause the Lord claimeth the whole person in the covenant of grace, and hath promised that the same man, body and soul together, shall be raised up in the last day through Christ, the second Adam. Wherefore let none think the soul a prisoner to be loosed from the body, seeing the redemption reacheth to both."}];
+  var idx = -1, speaking = false, paused = false, voice = null;
+  var HINTS = ['uk english female','english (united kingdom)','google uk english female','hazel','susan','kate','serena','fiona','libby','sonia','stella'];
+  var diag = document.getElementById('epDiag');
+  var diagParts = { support: '', voices: '', lastError: '' };
+  function renderDiag(){
+    var line = [diagParts.support, diagParts.voices, diagParts.lastError].filter(Boolean).join(' \u00b7 ');
+    if(line){ diag.textContent = line; diag.classList.add('show'); } else { diag.classList.remove('show'); }
+  }
+  if(!('speechSynthesis' in window)){
+    diagParts.support = 'Speech not supported in this browser';
+    renderDiag();
+  }
+
+  function pickVoice(){
+    var voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+    diagParts.voices = voices.length + ' voice' + (voices.length === 1 ? '' : 's') + ' found';
+    renderDiag();
+    if(!voices.length) return null;
+    var gb = voices.filter(function(v){ return (v.lang||'').toLowerCase() === 'en-gb'; });
+    function scored(list){ return list.find(function(v){ return HINTS.some(function(h){ return v.name.toLowerCase().includes(h); }); }); }
+    return scored(gb) || gb[0] || scored(voices) || voices.find(function(v){ return (v.lang||'').toLowerCase().startsWith('en'); }) || voices[0];
+  }
+  function refreshVoice(){
+    voice = pickVoice();
+    var label = document.getElementById('epVoice');
+    if(!voice){ label.textContent = 'Voice: unavailable in this browser'; return; }
+    var isUkFemale = HINTS.some(function(h){ return voice.name.toLowerCase().includes(h); }) && (voice.lang||'').toLowerCase() === 'en-gb';
+    label.textContent = 'Voice: ' + voice.name + (isUkFemale ? '' : ' (closest available)');
+  }
+  if(window.speechSynthesis){
+    // iOS Safari often reports zero voices on the very first call and only
+    // populates the list after onvoiceschanged fires (sometimes not at all
+    // until a user gesture happens) -- so we check on load, on the event,
+    // AND again right when Play is pressed.
+    window.speechSynthesis.cancel(); // clears any stuck iOS speech queue state
+    refreshVoice();
+    window.speechSynthesis.onvoiceschanged = refreshVoice;
+  }
+
+  function clearBtns(){ document.querySelectorAll('.elisten').forEach(function(b){ b.classList.remove('playing'); b.innerHTML = '\u25B6'; }); }
+  function updateControls(){
+    document.getElementById('epBack').disabled = idx <= 0;
+    document.getElementById('epFwd').disabled = idx >= QUEUE.length - 1 || idx === -1;
+    document.getElementById('epNow').textContent = (idx >= 0 && QUEUE[idx]) ? QUEUE[idx].label : 'Ready \u2014 press play or tap a card\u2019s \u25B6';
+  }
+  var resumeOffset = 0, lastBoundary = 0, intentionalStop = false;
+
+  function speakAt(i, fromOffset){
+    if(!window.speechSynthesis){ diagParts.lastError = 'speechSynthesis unavailable'; renderDiag(); return; }
+    if(i < 0 || i >= QUEUE.length) return;
+    if(!voice) refreshVoice(); // one more attempt right at play-time, post user-gesture
+    intentionalStop = true;
+    window.speechSynthesis.cancel(); clearBtns(); idx = i;
+    var item = QUEUE[i];
+    var startOffset = fromOffset || 0;
+    lastBoundary = startOffset;
+    var fullText = item.label + '. ' + item.text;
+    var utter = new SpeechSynthesisUtterance(fullText.slice(startOffset));
+    if(voice) utter.voice = voice;
+    utter.lang = voice ? voice.lang : 'en-GB';
+    utter.onboundary = function(e){
+      if(typeof e.charIndex === 'number') lastBoundary = startOffset + e.charIndex;
+    };
+    utter.onstart = function(){
+      intentionalStop = false; // this utterance is now the live one
+      diagParts.lastError = '';
+      renderDiag();
+      document.getElementById('epPlay').innerHTML = '\u23F8';
+      var btn = document.querySelector('.elisten[data-id="' + item.id + '"]');
+      if(btn){ btn.classList.add('playing'); btn.innerHTML = '\u23F8'; }
+      updateControls();
+    };
+    utter.onend = function(){
+      // Some browsers fire onend (not onerror) when WE call cancel() -- e.g.
+      // for pause or switching cards -- indistinguishable from a real finish
+      // except via this flag.
+      if(intentionalStop){ intentionalStop = false; return; }
+      speaking = false; clearBtns();
+      document.getElementById('epPlay').innerHTML = '\u25B6';
+      if(i < QUEUE.length - 1) speakAt(i + 1, 0); else updateControls();
+    };
+    utter.onerror = function(e){
+      if(intentionalStop){ intentionalStop = false; return; }
+      speaking = false; clearBtns();
+      document.getElementById('epPlay').innerHTML = '\u25B6';
+      diagParts.lastError = 'Error: ' + (e && e.error ? e.error : 'unknown');
+      renderDiag();
+    };
+    speaking = true;
+    paused = false;
+    try {
+      window.speechSynthesis.speak(utter);
+    } catch(err){
+      diagParts.lastError = 'Threw: ' + (err && err.message ? err.message : String(err));
+      renderDiag();
+    }
+  }
+
+  function pauseCurrent(){
+    // speechSynthesis.pause() is unreliable across browsers -- cancel() is
+    // respected far more consistently, so pause actually stops audio and we
+    // resume from the last known word boundary instead.
+    if(!window.speechSynthesis) return;
+    resumeOffset = lastBoundary;
+    intentionalStop = true;
+    window.speechSynthesis.cancel();
+    speaking = false;
+    paused = true;
+    clearBtns();
+    document.getElementById('epPlay').innerHTML = '\u25B6';
+    verifyStopped(1);
+  }
+
+  function verifyStopped(attempt){
+    // Some browsers still report speaking=true briefly after cancel(), or in
+    // rare cases don't actually stop. Check and retry a couple of times so we
+    // can tell a genuinely stuck browser apart from normal async timing.
+    setTimeout(function(){
+      var stillSpeaking = window.speechSynthesis && window.speechSynthesis.speaking;
+      if(stillSpeaking && attempt <= 3){
+        diagParts.lastError = 'Pause attempt ' + attempt + ': still speaking, retrying\u2026';
+        renderDiag();
+        intentionalStop = true;
+        window.speechSynthesis.cancel();
+        verifyStopped(attempt + 1);
+      } else if(stillSpeaking){
+        diagParts.lastError = 'Pause did not stop audio after 3 tries \u2014 browser not honoring cancel().';
+        renderDiag();
+      } else {
+        diagParts.lastError = '';
+        renderDiag();
+      }
+    }, 180);
+  }
+
+  document.getElementById('epPlay').addEventListener('click', function(){
+    if(!window.speechSynthesis) return;
+    var nativeSpeaking = window.speechSynthesis.speaking;
+    if(speaking && !paused){
+      diagParts.lastError = 'Pausing (state: speaking=' + speaking + ', native=' + nativeSpeaking + ')';
+      renderDiag();
+      pauseCurrent();
+    } else if(paused){
+      diagParts.lastError = 'Resuming from offset ' + resumeOffset;
+      renderDiag();
+      speakAt(idx, resumeOffset);
+    } else if(QUEUE.length){
+      diagParts.lastError = 'Starting fresh (state: speaking=' + speaking + ', paused=' + paused + ', native=' + nativeSpeaking + ') \u2014 if you expected this to pause instead, that\'s the bug';
+      renderDiag();
+      speakAt(idx >= 0 ? idx : 0, 0);
+    }
+  });
+  document.getElementById('epBack').addEventListener('click', function(){ if(idx > 0) speakAt(idx - 1, 0); });
+  document.getElementById('epFwd').addEventListener('click', function(){ if(idx < QUEUE.length - 1) speakAt(idx + 1, 0); });
+  document.querySelectorAll('.elisten').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var i = QUEUE.findIndex(function(q){ return q.id === btn.dataset.id; });
+      if(i === -1) return;
+      if(idx === i && speaking && !paused){
+        diagParts.lastError = 'Card button: pausing';
+        renderDiag();
+        pauseCurrent();
+      } else if(idx === i && paused){
+        diagParts.lastError = 'Card button: resuming from offset ' + resumeOffset;
+        renderDiag();
+        speakAt(i, resumeOffset);
+      } else {
+        speakAt(i, 0);
+      }
+    });
+  });
+  var printBtn = document.getElementById('printBtn');
+  if(printBtn){
+    printBtn.addEventListener('click', function(){
+      try {
+        window.print();
+      } catch(err){
+        alert('Couldn\'t open the print dialog automatically. Use your browser\'s own Print or Share option instead (e.g. the Share icon, then Print).');
+      }
+    });
+  }
+  updateControls();
+})();
+</script>
+</body></html>
